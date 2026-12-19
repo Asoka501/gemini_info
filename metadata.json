@@ -1,0 +1,6 @@
+{
+  "name": "Gemini 4 モデル比較ガイド",
+  "description": "Helium・Hydrogen・Neon・Carbonの特性、比較マトリクス、ユースケース別の推奨選定、コスト試算を一覧できるインタラクティブなリファレンスガイド。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
